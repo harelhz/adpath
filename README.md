@@ -8,6 +8,8 @@ of changes that cuts off *every* standard user from Domain Admin.
 
 Pure Python, zero dependencies, offline, single-file HTML report. 20,000-user domains analyze in under a second.
 
+![adpath HTML report: summary metrics and the fastest attack route, each step mapped to MITRE ATT&CK with abuse, detection and fix](docs/report-overview.png)
+
 ```text
 $ adpath analyze 20261207_BloodHound.zip --owned m.chen --html report.html
 
@@ -35,6 +37,8 @@ progress, and still leave all 217 users one phish away from Domain Admin.
 
 Attack-path tools answer *"how do I get to DA?"* adpath also answers the defender's question: *"what is the
 least we can change so that nobody can?"*, and it's provably minimal.
+
+![adpath remediation plan: three fixes from the minimum cut, where exposure stays at 217 of 217 users until the last one is applied](docs/report-remediation.png)
 
 ## Quick start
 
