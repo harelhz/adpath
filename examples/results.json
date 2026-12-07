@@ -1,0 +1,228 @@
+{
+  "domain": "ACME.LOCAL",
+  "owned": [
+    "M.CHEN@ACME.LOCAL"
+  ],
+  "paths": [
+    {
+      "cost": 5,
+      "rating": "Critical",
+      "edges": [
+        {
+          "src": "M.CHEN@ACME.LOCAL",
+          "dst": "DOMAIN USERS@ACME.LOCAL",
+          "rel": "MemberOf",
+          "cost": 0,
+          "attack_id": null,
+          "note": ""
+        },
+        {
+          "src": "DOMAIN USERS@ACME.LOCAL",
+          "dst": "WS-MKT-007.ACME.LOCAL",
+          "rel": "AdminTo",
+          "cost": 1,
+          "attack_id": "T1021.002",
+          "note": ""
+        },
+        {
+          "src": "WS-MKT-007.ACME.LOCAL",
+          "dst": "T.NGUYEN@ACME.LOCAL",
+          "rel": "HasSession",
+          "cost": 2,
+          "attack_id": "T1003.001",
+          "note": ""
+        },
+        {
+          "src": "T.NGUYEN@ACME.LOCAL",
+          "dst": "HELPDESK@ACME.LOCAL",
+          "rel": "MemberOf",
+          "cost": 0,
+          "attack_id": null,
+          "note": ""
+        },
+        {
+          "src": "HELPDESK@ACME.LOCAL",
+          "dst": "IT-SUPPORT@ACME.LOCAL",
+          "rel": "AddMember",
+          "cost": 1,
+          "attack_id": "T1098.007",
+          "note": ""
+        },
+        {
+          "src": "IT-SUPPORT@ACME.LOCAL",
+          "dst": "ACME.LOCAL",
+          "rel": "ADCSESC1",
+          "cost": 1,
+          "attack_id": "T1649",
+          "note": "WEBSERVER-LEGACY"
+        }
+      ]
+    },
+    {
+      "cost": 6,
+      "rating": "High",
+      "edges": [
+        {
+          "src": "M.CHEN@ACME.LOCAL",
+          "dst": "DOMAIN USERS@ACME.LOCAL",
+          "rel": "MemberOf",
+          "cost": 0,
+          "attack_id": null,
+          "note": ""
+        },
+        {
+          "src": "DOMAIN USERS@ACME.LOCAL",
+          "dst": "SVC_SQL@ACME.LOCAL",
+          "rel": "Kerberoast",
+          "cost": 3,
+          "attack_id": "T1558.003",
+          "note": ""
+        },
+        {
+          "src": "SVC_SQL@ACME.LOCAL",
+          "dst": "SRV-SQL01.ACME.LOCAL",
+          "rel": "AdminTo",
+          "cost": 1,
+          "attack_id": "T1021.002",
+          "note": ""
+        },
+        {
+          "src": "SRV-SQL01.ACME.LOCAL",
+          "dst": "R.KOWALSKI.ADM@ACME.LOCAL",
+          "rel": "HasSession",
+          "cost": 2,
+          "attack_id": "T1003.001",
+          "note": ""
+        },
+        {
+          "src": "R.KOWALSKI.ADM@ACME.LOCAL",
+          "dst": "DOMAIN ADMINS@ACME.LOCAL",
+          "rel": "MemberOf",
+          "cost": 0,
+          "attack_id": null,
+          "note": ""
+        },
+        {
+          "src": "DOMAIN ADMINS@ACME.LOCAL",
+          "dst": "ACME.LOCAL",
+          "rel": "GenericAll",
+          "cost": 0,
+          "attack_id": "T1098",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "cost": 8,
+      "rating": "High",
+      "edges": [
+        {
+          "src": "M.CHEN@ACME.LOCAL",
+          "dst": "DOMAIN USERS@ACME.LOCAL",
+          "rel": "MemberOf",
+          "cost": 0,
+          "attack_id": null,
+          "note": ""
+        },
+        {
+          "src": "DOMAIN USERS@ACME.LOCAL",
+          "dst": "SVC_EXCH@ACME.LOCAL",
+          "rel": "Kerberoast",
+          "cost": 6,
+          "attack_id": "T1558.003",
+          "note": ""
+        },
+        {
+          "src": "SVC_EXCH@ACME.LOCAL",
+          "dst": "EXCHANGE WINDOWS PERMISSIONS@ACME.LOCAL",
+          "rel": "MemberOf",
+          "cost": 0,
+          "attack_id": null,
+          "note": ""
+        },
+        {
+          "src": "EXCHANGE WINDOWS PERMISSIONS@ACME.LOCAL",
+          "dst": "ACME.LOCAL",
+          "rel": "WriteDacl",
+          "cost": 2,
+          "attack_id": "T1098",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "exposure": {
+    "exposed": 217,
+    "population": 217
+  },
+  "remediation": {
+    "complete": true,
+    "steps": [
+      {
+        "edge": {
+          "src": "IT-SUPPORT@ACME.LOCAL",
+          "dst": "ACME.LOCAL",
+          "rel": "ADCSESC1",
+          "cost": 1,
+          "attack_id": "T1649",
+          "note": "WEBSERVER-LEGACY"
+        },
+        "action": "Fix template WEBSERVER-LEGACY: turn off 'Supply in the request' or remove IT-SUPPORT's Enroll right",
+        "exposed_after": 217
+      },
+      {
+        "edge": {
+          "src": "EXCHANGE WINDOWS PERMISSIONS@ACME.LOCAL",
+          "dst": "ACME.LOCAL",
+          "rel": "WriteDacl",
+          "cost": 2,
+          "attack_id": "T1098",
+          "note": ""
+        },
+        "action": "Remove the WriteDacl permission that EXCHANGE WINDOWS PERMISSIONS holds on ACME.LOCAL",
+        "exposed_after": 217
+      },
+      {
+        "edge": {
+          "src": "SRV-SQL01.ACME.LOCAL",
+          "dst": "R.KOWALSKI.ADM@ACME.LOCAL",
+          "rel": "HasSession",
+          "cost": 2,
+          "attack_id": "T1003.001",
+          "note": ""
+        },
+        "action": "Stop R.KOWALSKI.ADM logging on to SRV-SQL01 (admin tiering); add R.KOWALSKI.ADM to Protected Users",
+        "exposed_after": 0
+      }
+    ]
+  },
+  "roastable": [
+    {
+      "user": "SVC_SQL@ACME.LOCAL",
+      "attack": "Kerberoast",
+      "pwd_age_days": 1460,
+      "leads_to_da": true
+    },
+    {
+      "user": "SVC_EXCH@ACME.LOCAL",
+      "attack": "Kerberoast",
+      "pwd_age_days": 210,
+      "leads_to_da": true
+    },
+    {
+      "user": "SVC_WEB@ACME.LOCAL",
+      "attack": "Kerberoast",
+      "pwd_age_days": 30,
+      "leads_to_da": false
+    },
+    {
+      "user": "LEGACY.SCANNER@ACME.LOCAL",
+      "attack": "ASREPRoast",
+      "pwd_age_days": 2190,
+      "leads_to_da": false
+    }
+  ],
+  "esc1_templates": [
+    "WEBSERVER-LEGACY"
+  ]
+}

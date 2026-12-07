@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACME.LOCAL attack paths</title>
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--ink:#14171c;--muted:#5d6573;--line:#e2e5ea;--accent:#3554d1;
+--crit:#c8283c;--high:#d4691b;--med:#b38a00;--ok:#1f8a4c;--chip:#eef1f6;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--surface:#161a21;--ink:#e7eaf0;
+--muted:#8d96a6;--line:#262c36;--accent:#7f9bff;--crit:#ff5c6f;--high:#ff9a4d;--med:#e6c14a;--ok:#4cd38a;--chip:#1f2530}}
+:root[data-theme=dark]{--bg:#0e1116;--surface:#161a21;--ink:#e7eaf0;--muted:#8d96a6;--line:#262c36;--accent:#7f9bff;
+--crit:#ff5c6f;--high:#ff9a4d;--med:#e6c14a;--ok:#4cd38a;--chip:#1f2530}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:clamp(28px,5vw,40px);margin:4px 0 10px;letter-spacing:-.02em}
+h2{font-size:20px;margin:40px 0 14px;letter-spacing:-.01em}
+h3{font-size:16px;margin:0}
+a{color:var(--accent)}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--muted);font-weight:600}
+.lede{font-size:18px;margin:0 0 8px}
+.muted{color:var(--muted)}.small{font-size:13px}.mono,code{font-family:var(--mono);font-size:.92em}
+.good{color:var(--ok)}.bad{color:var(--crit)}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.06em;color:#fff;vertical-align:2px}
+.r-critical{background:var(--crit)}.r-high{background:var(--high)}.r-medium{background:var(--med)}.r-ok{background:var(--ok)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:28px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column}
+.kpi .label{font-size:13px;color:var(--muted);font-weight:600}
+.kpi .value{font-size:34px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.kpi .sub{font-size:13px;color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:14px}
+.path header{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:14px;background:var(--bg);
+  border-radius:10px;border:1px dashed var(--line)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 4px;border-radius:8px;
+  background:var(--chip);font-family:var(--mono);font-size:13px;font-weight:600;max-width:100%;overflow-wrap:anywhere}
+.chip i{font-style:normal;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:5px;
+  font-size:11px;color:#fff;background:var(--muted)}
+.t-user i{background:#3f7be0}.t-group i{background:#8a5cd6}.t-computer i{background:#1d9a8a}.t-domain i{background:var(--crit)}
+.chip.owned{outline:2px solid var(--accent)}.chip.target{outline:2px solid var(--crit)}
+.link{display:inline-flex;flex-direction:column;align-items:center;font-size:11px;line-height:1.2;padding:0 2px}
+.link::after{content:"→";font-size:16px;line-height:1}
+.link b{font-weight:700}.link em{font-style:normal;color:var(--muted);font-family:var(--mono)}
+.link.member{color:var(--muted)}.link.member b{font-weight:500}
+.link.abuse b{color:var(--crit)}
+.steps,.plan{list-style:none;padding:0;margin:16px 0 0}
+.steps li{border-top:1px solid var(--line);padding:14px 0}
+.step-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px}
+.num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:var(--ink);
+  color:var(--bg);font-size:12px;font-weight:700;flex:none}
+.tech{font-size:13px;color:var(--muted)}
+.mitre{font-family:var(--mono);font-weight:700;text-decoration:none;font-size:12px;padding:1px 6px;border-radius:5px;
+  border:1px solid var(--accent)}
+dl{display:grid;grid-template-columns:70px 1fr;gap:4px 12px;margin:10px 0 0 36px;font-size:14px}
+dt{color:var(--muted);font-weight:600}dd{margin:0}
+details summary{cursor:pointer;color:var(--accent);margin-top:12px;font-weight:600}
+details.card summary{color:var(--ink);margin:0}details.card summary h3{display:inline}
+.plan li{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.fix{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.meter{height:10px;border-radius:999px;background:var(--chip);overflow:hidden}
+.meter span{display:block;height:100%;background:var(--crit);border-radius:999px}
+.meter-label{font-size:13px;color:var(--muted)}
+.callout{border-left:3px solid var(--high);padding:8px 14px;background:var(--bg);border-radius:0 8px 8px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+.grid2>*{min-width:0}.chip i{flex:none}
+.table-wrap{overflow-x:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+ul.plain{padding-left:18px;margin:10px 0 0}
+footer{margin-top:32px;text-align:center}
+@media (max-width:600px){dl{grid-template-columns:1fr;margin-left:0}dt{margin-top:6px}}
+</style></head>
+<body><main>
+  <header class="top">
+    <div class="eyebrow">adpath · Active Directory attack path assessment</div>
+    <h1>ACME.LOCAL</h1>
+    <p class="lede"><span class="badge r-critical">Critical</span> A single compromised account (<b>M.CHEN</b>) reaches full domain control in <b>4 attacker actions</b>.</p>
+    <p class="muted small">Generated 2026-12-07 · 313 objects ·
+      705 relationships · source: SharpHound collection (6 files) · foothold: <span class="mono">M.CHEN</span></p>
+  </header>
+
+  <section class="kpis">
+    <div class="kpi"><span class="label">Steps to Domain Admin</span>
+      <span class="value">4</span>
+      <span class="sub">from the foothold, cheapest route</span></div>
+    <div class="kpi"><span class="label">Users with a path</span>
+      <span class="value">100%</span><span class="sub">217 of 217 standard users</span></div>
+    <div class="kpi"><span class="label">Fixes to close every path</span>
+      <span class="value">3</span><span class="sub">minimum cut</span></div>
+    <div class="kpi"><span class="label">Escalating roastable accounts</span>
+      <span class="value">2</span><span class="sub">of 4 roastable</span></div>
+  </section>
+
+  <h2>Attack paths</h2>
+  
+      <article class="card path">
+        <header>
+          <h3>Fastest route</h3>
+          <span class="badge r-critical">Critical</span>
+          <span class="muted">4 attacker actions · cost 5</span>
+        </header>
+        <div class="chain"><span class="chip owned t-user" title="M.CHEN@ACME.LOCAL"><i>U</i>M.CHEN</span><span class="link member"><b>member of</b></span><span class="chip  t-group" title="DOMAIN USERS@ACME.LOCAL"><i>G</i>DOMAIN USERS</span><span class="link abuse"><b>AdminTo</b><em>T1021.002</em></span><span class="chip  t-computer" title="WS-MKT-007.ACME.LOCAL"><i>C</i>WS-MKT-007</span><span class="link abuse"><b>HasSession</b><em>T1003.001</em></span><span class="chip  t-user" title="T.NGUYEN@ACME.LOCAL"><i>U</i>T.NGUYEN</span><span class="link member"><b>member of</b></span><span class="chip  t-group" title="HELPDESK@ACME.LOCAL"><i>G</i>HELPDESK</span><span class="link abuse"><b>AddMember</b><em>T1098.007</em></span><span class="chip  t-group" title="IT-SUPPORT@ACME.LOCAL"><i>G</i>IT-SUPPORT</span><span class="link abuse"><b>ADCSESC1</b><em>T1649</em></span><span class="chip target t-domain" title="ACME.LOCAL"><i>D</i>ACME.LOCAL</span></div>
+        <ol class="steps">
+        <li>
+          <div class="step-head"><span class="num">1</span>
+            <strong>Local administrator</strong>
+            <span class="muted mono">DOMAIN USERS → WS-MKT-007</span>
+            <span class="tech"><a class="mitre" href="https://attack.mitre.org/techniques/T1021/002/" target="_blank" rel="noopener">T1021.002</a> SMB/Windows Admin Shares</span></div>
+          <dl>
+            <dt>Abuse</dt><dd>Authenticate to the host as a local administrator (e.g. Impacket wmiexec, PowerShell Remoting).</dd>
+            <dt>Detect</dt><dd>4624 logon type 3 from an unusual source, followed by 7045 service install or WMI process creation.</dd>
+            <dt>Fix</dt><dd>Remove DOMAIN USERS from the local Administrators group on WS-MKT-007 (deploy LAPS)</dd>
+          </dl>
+        </li>
+        <li>
+          <div class="step-head"><span class="num">2</span>
+            <strong>Logged-on credentials</strong>
+            <span class="muted mono">WS-MKT-007 → T.NGUYEN</span>
+            <span class="tech"><a class="mitre" href="https://attack.mitre.org/techniques/T1003/001/" target="_blank" rel="noopener">T1003.001</a> OS Credential Dumping: LSASS Memory</span></div>
+          <dl>
+            <dt>Abuse</dt><dd>With admin on the host, extract the logged-on user&#x27;s credential material from LSASS.</dd>
+            <dt>Detect</dt><dd>Sysmon event 10 (process access) targeting lsass.exe; EDR credential-theft alerts.</dd>
+            <dt>Fix</dt><dd>Stop T.NGUYEN logging on to WS-MKT-007 (admin tiering); add T.NGUYEN to Protected Users</dd>
+          </dl>
+        </li>
+        <li>
+          <div class="step-head"><span class="num">3</span>
+            <strong>Add group member</strong>
+            <span class="muted mono">HELPDESK → IT-SUPPORT</span>
+            <span class="tech"><a class="mitre" href="https://attack.mitre.org/techniques/T1098/007/" target="_blank" rel="noopener">T1098.007</a> Additional Local or Domain Groups</span></div>
+          <dl>
+            <dt>Abuse</dt><dd>Add an account you control to the group, inheriting its rights.</dd>
+            <dt>Detect</dt><dd>4728 / 4732 / 4756 member added to a security-enabled group.</dd>
+            <dt>Fix</dt><dd>Remove the AddMember permission that HELPDESK holds on IT-SUPPORT</dd>
+          </dl>
+        </li>
+        <li>
+          <div class="step-head"><span class="num">4</span>
+            <strong>ADCS ESC1</strong>
+            <span class="muted mono">IT-SUPPORT → ACME.LOCAL</span>
+            <span class="tech"><a class="mitre" href="https://attack.mitre.org/techniques/T1649/" target="_blank" rel="noopener">T1649</a> Steal or Forge Authentication Certificates</span></div>
+          <dl>
+            <dt>Abuse</dt><dd>Enroll in a template that lets the requester choose the subject, request a certificate as a Domain Admin, then authenticate with PKINIT. (template <code>WEBSERVER-LEGACY</code>)</dd>
+            <dt>Detect</dt><dd>4887 certificate issued where the requester differs from the certificate subject.</dd>
+            <dt>Fix</dt><dd>Fix template WEBSERVER-LEGACY: turn off &#x27;Supply in the request&#x27; or remove IT-SUPPORT&#x27;s Enroll right</dd>
+          </dl>
+        </li></ol>
+      </article>
+      <article class="card path">
+        <header>
+          <h3>Alternative route 1</h3>
+          <span class="badge r-high">High</span>
+          <span class="muted">3 attacker actions · cost 6</span>
+        </header>
+        <div class="chain"><span class="chip owned t-user" title="M.CHEN@ACME.LOCAL"><i>U</i>M.CHEN</span><span class="link member"><b>member of</b></span><span class="chip  t-group" title="DOMAIN USERS@ACME.LOCAL"><i>G</i>DOMAIN USERS</span><span class="link abuse"><b>Kerberoast</b><em>T1558.003</em></span><span class="chip  t-user" title="SVC_SQL@ACME.LOCAL"><i>U</i>SVC_SQL</span><span class="link abuse"><b>AdminTo</b><em>T1021.002</em></span><span class="chip  t-computer" title="SRV-SQL01.ACME.LOCAL"><i>C</i>SRV-SQL01</span><span class="link abuse"><b>HasSession</b><em>T1003.001</em></span><span class="chip  t-user" title="R.KOWALSKI.ADM@ACME.LOCAL"><i>U</i>R.KOWALSKI.ADM</span><span class="link member"><b>member of</b></span><span class="chip  t-group" title="DOMAIN ADMINS@ACME.LOCAL"><i>G</i>DOMAIN ADMINS</span><span class="link member"><b>controls</b></span><span class="chip target t-domain" title="ACME.LOCAL"><i>D</i>ACME.LOCAL</span></div>
+        <details><summary>Show 3 steps</summary><ol class="steps">
+        <li>
+          <div class="step-head"><span class="num">1</span>
+            <strong>Kerberoasting</strong>
+            <span class="muted mono">DOMAIN USERS → SVC_SQL</span>
+            <span class="tech"><a class="mitre" href="https://attack.mitre.org/techniques/T1558/003/" target="_blank" rel="noopener">T1558.003</a> Steal or Forge Kerberos Tickets: Kerberoasting</span></div>
+          <dl>
+            <dt>Abuse</dt><dd>Any domain user can request a service ticket for the SPN and crack it offline.</dd>
+            <dt>Detect</dt><dd>4769 requests with RC4 encryption (0x17), or a burst of SPN requests from one account.</dd>
+            <dt>Fix</dt><dd>Rotate SVC_SQL&#x27;s password to 25+ random characters or convert it to a gMSA</dd>
+          </dl>
+        </li>
+        <li>
+          <div class="step-head"><span class="num">2</span>
+            <strong>Local administrator</strong>
+            <span class="muted mono">SVC_SQL → SRV-SQL01</span>
+            <span class="tech"><a class="mitre" href="https://attack.mitre.org/techniques/T1021/002/" target="_blank" rel="noopener">T1021.002</a> SMB/Windows Admin Shares</span></div>
+          <dl>
+            <dt>Abuse</dt><dd>Authenticate to the host as a local administrator (e.g. Impacket wmiexec, PowerShell Remoting).</dd>
+            <dt>Detect</dt><dd>4624 logon type 3 from an unusual source, followed by 7045 service install or WMI process creation.</dd>
+            <dt>Fix</dt><dd>Remove SVC_SQL from the local Administrators group on SRV-SQL01 (deploy LAPS)</dd>
+          </dl>
+        </li>
+        <li>
+          <div class="step-head"><span class="num">3</span>
+            <strong>Logged-on credentials</strong>
+            <span class="muted mono">SRV-SQL01 → R.KOWALSKI.ADM</span>
+            <span class="tech"><a class="mitre" href="https://attack.mitre.org/techniques/T1003/001/" target="_blank" rel="noopener">T1003.001</a> OS Credential Dumping: LSASS Memory</span></div>
+          <dl>
+            <dt>Abuse</dt><dd>With admin on the host, extract the logged-on user&#x27;s credential material from LSASS.</dd>
+            <dt>Detect</dt><dd>Sysmon event 10 (process access) targeting lsass.exe; EDR credential-theft alerts.</dd>
+            <dt>Fix</dt><dd>Stop R.KOWALSKI.ADM logging on to SRV-SQL01 (admin tiering); add R.KOWALSKI.ADM to Protected Users</dd>
+          </dl>
+        </li></ol></details>
+      </article>
+      <article class="card path">
+        <header>
+          <h3>Alternative route 2</h3>
+          <span class="badge r-high">High</span>
+          <span class="muted">2 attacker actions · cost 8</span>
+        </header>
+        <div class="chain"><span class="chip owned t-user" title="M.CHEN@ACME.LOCAL"><i>U</i>M.CHEN</span><span class="link member"><b>member of</b></span><span class="chip  t-group" title="DOMAIN USERS@ACME.LOCAL"><i>G</i>DOMAIN USERS</span><span class="link abuse"><b>Kerberoast</b><em>T1558.003</em></span><span class="chip  t-user" title="SVC_EXCH@ACME.LOCAL"><i>U</i>SVC_EXCH</span><span class="link member"><b>member of</b></span><span class="chip  t-group" title="EXCHANGE WINDOWS PERMISSIONS@ACME.LOCAL"><i>G</i>EXCHANGE WINDOWS PERMISSIONS</span><span class="link abuse"><b>WriteDacl</b><em>T1098</em></span><span class="chip target t-domain" title="ACME.LOCAL"><i>D</i>ACME.LOCAL</span></div>
+        <details><summary>Show 2 steps</summary><ol class="steps">
+        <li>
+          <div class="step-head"><span class="num">1</span>
+            <strong>Kerberoasting</strong>
+            <span class="muted mono">DOMAIN USERS → SVC_EXCH</span>
+            <span class="tech"><a class="mitre" href="https://attack.mitre.org/techniques/T1558/003/" target="_blank" rel="noopener">T1558.003</a> Steal or Forge Kerberos Tickets: Kerberoasting</span></div>
+          <dl>
+            <dt>Abuse</dt><dd>Any domain user can request a service ticket for the SPN and crack it offline.</dd>
+            <dt>Detect</dt><dd>4769 requests with RC4 encryption (0x17), or a burst of SPN requests from one account.</dd>
+            <dt>Fix</dt><dd>Rotate SVC_EXCH&#x27;s password to 25+ random characters or convert it to a gMSA</dd>
+          </dl>
+        </li>
+        <li>
+          <div class="step-head"><span class="num">2</span>
+            <strong>Modify permissions</strong>
+            <span class="muted mono">EXCHANGE WINDOWS PERMISSIONS → ACME.LOCAL</span>
+            <span class="tech"><a class="mitre" href="https://attack.mitre.org/techniques/T1098/" target="_blank" rel="noopener">T1098</a> Account Manipulation</span></div>
+          <dl>
+            <dt>Abuse</dt><dd>Grant yourself any right on the object (e.g. DCSync replication rights on the domain).</dd>
+            <dt>Detect</dt><dd>5136 nTSecurityDescriptor change on the object.</dd>
+            <dt>Fix</dt><dd>Remove the WriteDacl permission that EXCHANGE WINDOWS PERMISSIONS holds on ACME.LOCAL</dd>
+          </dl>
+        </li></ol></details>
+      </article>
+
+  <h2>Remediation plan</h2>
+  <section class="card">
+      <p>Computed with <b>max-flow / min-cut</b> over the attack graph: this is the <b>smallest set of
+      changes</b> that removes every path to domain compromise for all 217 exposed users.
+      They are ordered so each step removes as much exposure as possible.</p>
+      <p class="callout">The routes back each other up: fixing any 2 of these leaves every exposed user with a path. Only the full set of 3 closes them all.</p>
+      <ol class="plan">
+        <li>
+          <span class="num">1</span>
+          <div class="fix">
+            <strong>Fix template WEBSERVER-LEGACY: turn off &#x27;Supply in the request&#x27; or remove IT-SUPPORT&#x27;s Enroll right</strong>
+            <span class="muted">Breaks the <b>ADCS ESC1</b> step
+              (IT-SUPPORT → ACME.LOCAL)</span>
+            <div class="meter" role="img" aria-label="217 of 217 users still exposed">
+              <span style="width:100.0%"></span></div>
+            <span class="meter-label"><b>217</b> / 217 users still exposed · <span class="muted">no change yet: other routes remain</span></span>
+          </div>
+        </li>
+        <li>
+          <span class="num">2</span>
+          <div class="fix">
+            <strong>Remove the WriteDacl permission that EXCHANGE WINDOWS PERMISSIONS holds on ACME.LOCAL</strong>
+            <span class="muted">Breaks the <b>Modify permissions</b> step
+              (EXCHANGE WINDOWS PERMISSIONS → ACME.LOCAL)</span>
+            <div class="meter" role="img" aria-label="217 of 217 users still exposed">
+              <span style="width:100.0%"></span></div>
+            <span class="meter-label"><b>217</b> / 217 users still exposed · <span class="muted">no change yet: other routes remain</span></span>
+          </div>
+        </li>
+        <li>
+          <span class="num">3</span>
+          <div class="fix">
+            <strong>Stop R.KOWALSKI.ADM logging on to SRV-SQL01 (admin tiering); add R.KOWALSKI.ADM to Protected Users</strong>
+            <span class="muted">Breaks the <b>Logged-on credentials</b> step
+              (SRV-SQL01 → R.KOWALSKI.ADM)</span>
+            <div class="meter" role="img" aria-label="0 of 217 users still exposed">
+              <span style="width:0.0%"></span></div>
+            <span class="meter-label"><b>0</b> / 217 users still exposed · <span class="good">−217 users</span></span>
+          </div>
+        </li></ol></section>
+
+  <h2>Supporting findings</h2>
+  
+      <div class="grid2">
+        <section class="card"><h3>Roastable accounts</h3><div class="table-wrap"><table><thead><tr><th>Account</th><th>Attack</th><th>Password age</th>
+        <th>Own path to DA</th></tr></thead><tbody><tr><td class='mono'>SVC_SQL</td><td>Kerberoast</td><td>1460 days</td><td><span class=bad>Yes</span></td></tr><tr><td class='mono'>SVC_EXCH</td><td>Kerberoast</td><td>210 days</td><td><span class=bad>Yes</span></td></tr><tr><td class='mono'>LEGACY.SCANNER</td><td>ASREPRoast</td><td>2190 days</td><td><span class=muted>No</span></td></tr><tr><td class='mono'>SVC_WEB</td><td>Kerberoast</td><td>30 days</td><td><span class=muted>No</span></td></tr></tbody></table></div></section>
+        <section class="card"><h3>ADCS templates vulnerable to ESC1</h3><ul class="plain"><li><code>WEBSERVER-LEGACY</code>: enrollee supplies subject, client-auth EKU, no manager approval</li></ul></section>
+      </div>
+
+  
+      <details class="card"><summary><h3>Methodology &amp; cost model</h3></summary>
+        <p>Principals and their relationships form a directed graph where an edge means "control of A
+        yields control of B". Each edge carries a cost for operator effort and detection risk. The
+        engine finds the cheapest routes with Dijkstra and Yen's k-shortest-paths, measures exposure by
+        reverse reachability from the domain, and plans remediation with an Edmonds-Karp minimum cut.
+        Kerberoast and AS-REP costs drop for passwords older than one year.</p>
+        <div class="table-wrap"><table><thead><tr><th>Relationship</th><th>Cost</th><th>ATT&amp;CK</th></tr></thead>
+        <tbody><tr><td>MemberOf</td><td>0</td><td>—</td></tr><tr><td>AdminTo</td><td>1</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1021/002/ target=_blank rel=noopener>T1021.002</a></td></tr><tr><td>HasSession</td><td>2</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1003/001/ target=_blank rel=noopener>T1003.001</a></td></tr><tr><td>GenericAll</td><td>1</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1098/ target=_blank rel=noopener>T1098</a></td></tr><tr><td>GenericWrite</td><td>2</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1098/ target=_blank rel=noopener>T1098</a></td></tr><tr><td>ForceChangePassword</td><td>2</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1098/ target=_blank rel=noopener>T1098</a></td></tr><tr><td>AddMember</td><td>1</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1098/007/ target=_blank rel=noopener>T1098.007</a></td></tr><tr><td>WriteDacl</td><td>2</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1098/ target=_blank rel=noopener>T1098</a></td></tr><tr><td>WriteOwner</td><td>3</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1098/ target=_blank rel=noopener>T1098</a></td></tr><tr><td>DCSync</td><td>1</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1003/006/ target=_blank rel=noopener>T1003.006</a></td></tr><tr><td>DomainController</td><td>0</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1003/003/ target=_blank rel=noopener>T1003.003</a></td></tr><tr><td>Kerberoast</td><td>3</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1558/003/ target=_blank rel=noopener>T1558.003</a></td></tr><tr><td>ASREPRoast</td><td>3</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1558/004/ target=_blank rel=noopener>T1558.004</a></td></tr><tr><td>Owns</td><td>2</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1098/ target=_blank rel=noopener>T1098</a></td></tr><tr><td>AddKeyCredentialLink</td><td>1</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1098/ target=_blank rel=noopener>T1098</a></td></tr><tr><td>WriteSPN</td><td>3</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1558/003/ target=_blank rel=noopener>T1558.003</a></td></tr><tr><td>ReadLAPSPassword</td><td>1</td><td>—</td></tr><tr><td>ReadGMSAPassword</td><td>1</td><td>—</td></tr><tr><td>AllowedToDelegate</td><td>2</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1558/ target=_blank rel=noopener>T1558</a></td></tr><tr><td>AllowedToAct</td><td>2</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1558/ target=_blank rel=noopener>T1558</a></td></tr><tr><td>AddAllowedToAct</td><td>3</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1558/ target=_blank rel=noopener>T1558</a></td></tr><tr><td>AddComputer</td><td>1</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1136/002/ target=_blank rel=noopener>T1136.002</a></td></tr><tr><td>ADCSESC1</td><td>1</td><td><a class=mitre href=https://attack.mitre.org/techniques/T1649/ target=_blank rel=noopener>T1649</a></td></tr></tbody></table></div>
+      </details>
+  <footer class="muted small">For authorized security testing and defensive review only.</footer>
+</main></body></html>

@@ -1,0 +1,5597 @@
+{
+ "domain": "ACME.LOCAL",
+ "owned": [
+  "M.CHEN@ACME.LOCAL"
+ ],
+ "nodes": [
+  {
+   "id": "ACME.LOCAL",
+   "type": "Domain",
+   "props": {}
+  },
+  {
+   "id": "DOMAIN USERS@ACME.LOCAL",
+   "type": "Group",
+   "props": {
+    "well_known": "domain_users"
+   }
+  },
+  {
+   "id": "DOMAIN ADMINS@ACME.LOCAL",
+   "type": "Group",
+   "props": {
+    "tier0": true
+   }
+  },
+  {
+   "id": "ENTERPRISE ADMINS@ACME.LOCAL",
+   "type": "Group",
+   "props": {
+    "tier0": true
+   }
+  },
+  {
+   "id": "IT-SUPPORT@ACME.LOCAL",
+   "type": "Group",
+   "props": {}
+  },
+  {
+   "id": "HELPDESK@ACME.LOCAL",
+   "type": "Group",
+   "props": {}
+  },
+  {
+   "id": "EXCHANGE WINDOWS PERMISSIONS@ACME.LOCAL",
+   "type": "Group",
+   "props": {}
+  },
+  {
+   "id": "DC01.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows Server 2022",
+    "tier0": true
+   }
+  },
+  {
+   "id": "DC02.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows Server 2022",
+    "tier0": true
+   }
+  },
+  {
+   "id": "R.KOWALSKI.ADM@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "pwdlastset_days": 60,
+    "enabled": true
+   }
+  },
+  {
+   "id": "S.HADDAD.ADM@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "pwdlastset_days": 60,
+    "enabled": true
+   }
+  },
+  {
+   "id": "MARKETING@ACME.LOCAL",
+   "type": "Group",
+   "props": {}
+  },
+  {
+   "id": "N.MULLER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 42
+   }
+  },
+  {
+   "id": "T.SILVA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 192
+   }
+  },
+  {
+   "id": "V.MULLER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 264
+   }
+  },
+  {
+   "id": "G.PATEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 49
+   }
+  },
+  {
+   "id": "O.KHAN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 40
+   }
+  },
+  {
+   "id": "H.KIM@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 287
+   }
+  },
+  {
+   "id": "O.MULLER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 294
+   }
+  },
+  {
+   "id": "D.JONES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 327
+   }
+  },
+  {
+   "id": "V.MULLER2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 300
+   }
+  },
+  {
+   "id": "V.ITO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 30
+   }
+  },
+  {
+   "id": "H.PATEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 290
+   }
+  },
+  {
+   "id": "E.MORENO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 219
+   }
+  },
+  {
+   "id": "E.COHEN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 297
+   }
+  },
+  {
+   "id": "K.WANG@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 57
+   }
+  },
+  {
+   "id": "V.IVANOV@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 195
+   }
+  },
+  {
+   "id": "D.ROSSI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 293
+   }
+  },
+  {
+   "id": "B.DUBOIS@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 259
+   }
+  },
+  {
+   "id": "T.NAGY@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 165
+   }
+  },
+  {
+   "id": "P.QUINN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 190
+   }
+  },
+  {
+   "id": "K.SATO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 97
+   }
+  },
+  {
+   "id": "H.KIM2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 299
+   }
+  },
+  {
+   "id": "K.YILMAZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 258
+   }
+  },
+  {
+   "id": "L.PERES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 152
+   }
+  },
+  {
+   "id": "Y.ROSSI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 65
+   }
+  },
+  {
+   "id": "S.KHAN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 89
+   }
+  },
+  {
+   "id": "L.BROWN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 255
+   }
+  },
+  {
+   "id": "O.PATEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 347
+   }
+  },
+  {
+   "id": "C.OKAFOR@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 179
+   }
+  },
+  {
+   "id": "M.TANAKA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 301
+   }
+  },
+  {
+   "id": "P.ROSSI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 52
+   }
+  },
+  {
+   "id": "J.REYES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 361
+   }
+  },
+  {
+   "id": "C.MULLER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 379
+   }
+  },
+  {
+   "id": "K.PERES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 150
+   }
+  },
+  {
+   "id": "N.BERG@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 16
+   }
+  },
+  {
+   "id": "P.BERG@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 91
+   }
+  },
+  {
+   "id": "Y.COHEN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 257
+   }
+  },
+  {
+   "id": "B.DUBOIS2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 398
+   }
+  },
+  {
+   "id": "K.NOVAK@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 383
+   }
+  },
+  {
+   "id": "H.ITO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 205
+   }
+  },
+  {
+   "id": "R.KIM@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 90
+   }
+  },
+  {
+   "id": "WS-MKT-001.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-MKT-002.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-MKT-003.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-MKT-004.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-MKT-005.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-MKT-006.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-MKT-007.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-MKT-008.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-MKT-009.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-MKT-010.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-MKT-011.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-MKT-012.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "SALES@ACME.LOCAL",
+   "type": "Group",
+   "props": {}
+  },
+  {
+   "id": "Y.MULLER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 238
+   }
+  },
+  {
+   "id": "T.ITO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 208
+   }
+  },
+  {
+   "id": "N.ITO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 58
+   }
+  },
+  {
+   "id": "R.ITO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 36
+   }
+  },
+  {
+   "id": "G.ROSSI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 111
+   }
+  },
+  {
+   "id": "P.LOPEZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 61
+   }
+  },
+  {
+   "id": "L.MULLER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 57
+   }
+  },
+  {
+   "id": "A.BROWN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 279
+   }
+  },
+  {
+   "id": "D.COSTA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 319
+   }
+  },
+  {
+   "id": "A.ROSSI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 111
+   }
+  },
+  {
+   "id": "Y.HALL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 81
+   }
+  },
+  {
+   "id": "J.BERG@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 313
+   }
+  },
+  {
+   "id": "M.REYES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 67
+   }
+  },
+  {
+   "id": "D.TANAKA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 243
+   }
+  },
+  {
+   "id": "R.REYES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 164
+   }
+  },
+  {
+   "id": "C.BROWN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 57
+   }
+  },
+  {
+   "id": "L.AHMED@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 250
+   }
+  },
+  {
+   "id": "F.YILMAZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 16
+   }
+  },
+  {
+   "id": "G.YILMAZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 190
+   }
+  },
+  {
+   "id": "E.GARCIA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 393
+   }
+  },
+  {
+   "id": "S.WEBER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 334
+   }
+  },
+  {
+   "id": "C.AHMED@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 270
+   }
+  },
+  {
+   "id": "M.LOPEZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 187
+   }
+  },
+  {
+   "id": "H.VOGEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 173
+   }
+  },
+  {
+   "id": "H.IVANOV@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 127
+   }
+  },
+  {
+   "id": "N.JONES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 107
+   }
+  },
+  {
+   "id": "S.TANAKA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 187
+   }
+  },
+  {
+   "id": "A.GARCIA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 148
+   }
+  },
+  {
+   "id": "R.AHMED@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 104
+   }
+  },
+  {
+   "id": "Y.BERG@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 233
+   }
+  },
+  {
+   "id": "M.COSTA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 46
+   }
+  },
+  {
+   "id": "H.SILVA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 121
+   }
+  },
+  {
+   "id": "R.IVANOV@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 177
+   }
+  },
+  {
+   "id": "G.REYES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 324
+   }
+  },
+  {
+   "id": "Y.SMITH@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 250
+   }
+  },
+  {
+   "id": "M.KIM@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 343
+   }
+  },
+  {
+   "id": "D.HALL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 369
+   }
+  },
+  {
+   "id": "G.REYES2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 96
+   }
+  },
+  {
+   "id": "O.LEVI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 49
+   }
+  },
+  {
+   "id": "N.QUINN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 210
+   }
+  },
+  {
+   "id": "WS-SAL-001.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-SAL-002.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-SAL-003.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-SAL-004.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-SAL-005.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-SAL-006.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-SAL-007.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-SAL-008.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-SAL-009.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-SAL-010.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-SAL-011.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-SAL-012.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "FINANCE@ACME.LOCAL",
+   "type": "Group",
+   "props": {}
+  },
+  {
+   "id": "L.AHMED2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 283
+   }
+  },
+  {
+   "id": "O.NOVAK@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 36
+   }
+  },
+  {
+   "id": "M.QUINN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 344
+   }
+  },
+  {
+   "id": "V.YILMAZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 220
+   }
+  },
+  {
+   "id": "S.NOVAK@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 277
+   }
+  },
+  {
+   "id": "E.YILMAZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 266
+   }
+  },
+  {
+   "id": "A.PERES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 98
+   }
+  },
+  {
+   "id": "Y.SMITH2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 81
+   }
+  },
+  {
+   "id": "F.BROWN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 247
+   }
+  },
+  {
+   "id": "Y.COHEN2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 289
+   }
+  },
+  {
+   "id": "B.OKAFOR@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 354
+   }
+  },
+  {
+   "id": "S.YILMAZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 289
+   }
+  },
+  {
+   "id": "R.SILVA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 291
+   }
+  },
+  {
+   "id": "B.SATO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 102
+   }
+  },
+  {
+   "id": "J.PATEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 400
+   }
+  },
+  {
+   "id": "D.VOGEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 236
+   }
+  },
+  {
+   "id": "T.GARCIA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 394
+   }
+  },
+  {
+   "id": "C.PERES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 171
+   }
+  },
+  {
+   "id": "Y.VOGEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 315
+   }
+  },
+  {
+   "id": "S.IVANOV@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 359
+   }
+  },
+  {
+   "id": "J.PERES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 265
+   }
+  },
+  {
+   "id": "T.REYES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 264
+   }
+  },
+  {
+   "id": "H.YILMAZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 137
+   }
+  },
+  {
+   "id": "T.IVANOV@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 234
+   }
+  },
+  {
+   "id": "E.KHAN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 67
+   }
+  },
+  {
+   "id": "N.PERES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 166
+   }
+  },
+  {
+   "id": "C.SATO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 224
+   }
+  },
+  {
+   "id": "C.DUBOIS@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 347
+   }
+  },
+  {
+   "id": "K.COHEN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 84
+   }
+  },
+  {
+   "id": "M.BROWN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 134
+   }
+  },
+  {
+   "id": "E.QUINN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 117
+   }
+  },
+  {
+   "id": "D.ITO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 254
+   }
+  },
+  {
+   "id": "F.JONES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 87
+   }
+  },
+  {
+   "id": "O.VOGEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 211
+   }
+  },
+  {
+   "id": "L.KHAN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 105
+   }
+  },
+  {
+   "id": "M.OKAFOR@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 52
+   }
+  },
+  {
+   "id": "M.GARCIA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 178
+   }
+  },
+  {
+   "id": "T.QUINN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 230
+   }
+  },
+  {
+   "id": "A.HALL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 174
+   }
+  },
+  {
+   "id": "S.MORENO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 267
+   }
+  },
+  {
+   "id": "WS-FIN-001.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-FIN-002.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-FIN-003.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-FIN-004.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-FIN-005.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-FIN-006.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-FIN-007.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-FIN-008.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-FIN-009.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-FIN-010.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-FIN-011.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-FIN-012.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "ENGINEERING@ACME.LOCAL",
+   "type": "Group",
+   "props": {}
+  },
+  {
+   "id": "J.COHEN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 237
+   }
+  },
+  {
+   "id": "A.LEVI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 288
+   }
+  },
+  {
+   "id": "O.LARSEN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 323
+   }
+  },
+  {
+   "id": "E.PATEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 274
+   }
+  },
+  {
+   "id": "H.COHEN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 87
+   }
+  },
+  {
+   "id": "J.MULLER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 97
+   }
+  },
+  {
+   "id": "G.WEBER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 326
+   }
+  },
+  {
+   "id": "K.YILMAZ2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 393
+   }
+  },
+  {
+   "id": "G.MORENO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 233
+   }
+  },
+  {
+   "id": "S.WANG@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 143
+   }
+  },
+  {
+   "id": "M.GARCIA2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 133
+   }
+  },
+  {
+   "id": "B.SMITH@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 14
+   }
+  },
+  {
+   "id": "S.IVANOV2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 268
+   }
+  },
+  {
+   "id": "R.SATO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 233
+   }
+  },
+  {
+   "id": "D.NAGY@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 341
+   }
+  },
+  {
+   "id": "R.ITO2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 264
+   }
+  },
+  {
+   "id": "K.DUBOIS@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 122
+   }
+  },
+  {
+   "id": "L.IVANOV@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 366
+   }
+  },
+  {
+   "id": "E.ITO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 182
+   }
+  },
+  {
+   "id": "B.NOVAK@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 12
+   }
+  },
+  {
+   "id": "C.AHMED2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 225
+   }
+  },
+  {
+   "id": "F.MULLER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 48
+   }
+  },
+  {
+   "id": "N.VOGEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 348
+   }
+  },
+  {
+   "id": "K.SATO2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 359
+   }
+  },
+  {
+   "id": "K.PATEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 240
+   }
+  },
+  {
+   "id": "F.LOPEZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 142
+   }
+  },
+  {
+   "id": "P.SMITH@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 139
+   }
+  },
+  {
+   "id": "M.LEVI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 285
+   }
+  },
+  {
+   "id": "L.SATO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 22
+   }
+  },
+  {
+   "id": "K.DUBOIS2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 187
+   }
+  },
+  {
+   "id": "F.SMITH@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 176
+   }
+  },
+  {
+   "id": "N.KIM@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 248
+   }
+  },
+  {
+   "id": "J.VOGEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 340
+   }
+  },
+  {
+   "id": "G.SATO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 263
+   }
+  },
+  {
+   "id": "A.KIM@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 140
+   }
+  },
+  {
+   "id": "C.BROWN2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 209
+   }
+  },
+  {
+   "id": "V.PATEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 206
+   }
+  },
+  {
+   "id": "A.WEBER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 160
+   }
+  },
+  {
+   "id": "H.KIM3@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 304
+   }
+  },
+  {
+   "id": "S.BROWN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 341
+   }
+  },
+  {
+   "id": "WS-ENG-001.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-ENG-002.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-ENG-003.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-ENG-004.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-ENG-005.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-ENG-006.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-ENG-007.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-ENG-008.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-ENG-009.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-ENG-010.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-ENG-011.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-ENG-012.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "HR@ACME.LOCAL",
+   "type": "Group",
+   "props": {}
+  },
+  {
+   "id": "J.SMITH@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 238
+   }
+  },
+  {
+   "id": "C.VOGEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 279
+   }
+  },
+  {
+   "id": "C.YILMAZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 38
+   }
+  },
+  {
+   "id": "R.AHMED2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 43
+   }
+  },
+  {
+   "id": "J.SATO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 378
+   }
+  },
+  {
+   "id": "G.JONES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 383
+   }
+  },
+  {
+   "id": "P.TANAKA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 200
+   }
+  },
+  {
+   "id": "C.REYES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 355
+   }
+  },
+  {
+   "id": "K.PATEL2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 320
+   }
+  },
+  {
+   "id": "G.ROSSI2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 312
+   }
+  },
+  {
+   "id": "E.LEVI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 135
+   }
+  },
+  {
+   "id": "K.NOVAK2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 11
+   }
+  },
+  {
+   "id": "R.MULLER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 253
+   }
+  },
+  {
+   "id": "J.SILVA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 359
+   }
+  },
+  {
+   "id": "G.TANAKA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 153
+   }
+  },
+  {
+   "id": "S.MORENO2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 242
+   }
+  },
+  {
+   "id": "P.QUINN2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 397
+   }
+  },
+  {
+   "id": "D.IVANOV@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 164
+   }
+  },
+  {
+   "id": "C.REYES2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 13
+   }
+  },
+  {
+   "id": "K.QUINN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 44
+   }
+  },
+  {
+   "id": "S.PERES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 142
+   }
+  },
+  {
+   "id": "N.DUBOIS@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 112
+   }
+  },
+  {
+   "id": "C.KIM@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 77
+   }
+  },
+  {
+   "id": "S.AHMED@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 189
+   }
+  },
+  {
+   "id": "E.VOGEL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 148
+   }
+  },
+  {
+   "id": "D.COSTA2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 123
+   }
+  },
+  {
+   "id": "R.TANAKA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 206
+   }
+  },
+  {
+   "id": "A.LOPEZ@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 6
+   }
+  },
+  {
+   "id": "R.PERES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 212
+   }
+  },
+  {
+   "id": "K.BROWN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 218
+   }
+  },
+  {
+   "id": "M.HALL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 166
+   }
+  },
+  {
+   "id": "D.LEVI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 5
+   }
+  },
+  {
+   "id": "L.LEVI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 208
+   }
+  },
+  {
+   "id": "D.IVANOV2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 370
+   }
+  },
+  {
+   "id": "A.MORENO@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 134
+   }
+  },
+  {
+   "id": "M.ROSSI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 206
+   }
+  },
+  {
+   "id": "N.ROSSI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 189
+   }
+  },
+  {
+   "id": "O.LARSEN2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 29
+   }
+  },
+  {
+   "id": "J.SILVA2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 31
+   }
+  },
+  {
+   "id": "K.BROWN2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 132
+   }
+  },
+  {
+   "id": "WS-HR-001.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-HR-002.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-HR-003.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-HR-004.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-HR-005.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-HR-006.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-HR-007.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-HR-008.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-HR-009.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-HR-010.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-HR-011.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "WS-HR-012.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows 11"
+   }
+  },
+  {
+   "id": "M.CHEN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 347
+   }
+  },
+  {
+   "id": "N.COHEN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 90
+   }
+  },
+  {
+   "id": "F.ROSSI@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 111
+   }
+  },
+  {
+   "id": "S.TANAKA2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 286
+   }
+  },
+  {
+   "id": "H.PERES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 175
+   }
+  },
+  {
+   "id": "T.NGUYEN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 393
+   }
+  },
+  {
+   "id": "P.NAGY@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 76
+   }
+  },
+  {
+   "id": "T.IVANOV2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 129
+   }
+  },
+  {
+   "id": "C.WANG@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 180
+   }
+  },
+  {
+   "id": "T.KIM@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 168
+   }
+  },
+  {
+   "id": "H.COSTA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 137
+   }
+  },
+  {
+   "id": "V.IVANOV2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": true,
+    "pwdlastset_days": 15
+   }
+  },
+  {
+   "id": "O.HALL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 1935
+   }
+  },
+  {
+   "id": "N.LARSEN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 830
+   }
+  },
+  {
+   "id": "J.COSTA@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 1420
+   }
+  },
+  {
+   "id": "G.KIM@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 1483
+   }
+  },
+  {
+   "id": "N.PERES2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 1187
+   }
+  },
+  {
+   "id": "E.PATEL2@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 444
+   }
+  },
+  {
+   "id": "R.SMITH@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 1602
+   }
+  },
+  {
+   "id": "P.PERES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 1481
+   }
+  },
+  {
+   "id": "E.BROWN@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 858
+   }
+  },
+  {
+   "id": "P.KIM@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 1878
+   }
+  },
+  {
+   "id": "E.JONES@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 402
+   }
+  },
+  {
+   "id": "K.NOVAK3@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "enabled": false,
+    "pwdlastset_days": 1721
+   }
+  },
+  {
+   "id": "SRV-SQL01.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows Server 2019"
+   }
+  },
+  {
+   "id": "SRV-WEB01.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows Server 2019"
+   }
+  },
+  {
+   "id": "SRV-FILE01.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows Server 2016"
+   }
+  },
+  {
+   "id": "SRV-CA01.ACME.LOCAL",
+   "type": "Computer",
+   "props": {
+    "os": "Windows Server 2019",
+    "role": "Enterprise CA"
+   }
+  },
+  {
+   "id": "WEBSERVER-LEGACY@ACME.LOCAL",
+   "type": "CertTemplate",
+   "props": {
+    "enrollee_supplies_subject": true,
+    "client_auth": true,
+    "manager_approval": false,
+    "ca": "ACME-CA"
+   }
+  },
+  {
+   "id": "USER@ACME.LOCAL",
+   "type": "CertTemplate",
+   "props": {
+    "enrollee_supplies_subject": false,
+    "client_auth": true
+   }
+  },
+  {
+   "id": "SVC_SQL@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "spn": true,
+    "pwdlastset_days": 1460,
+    "enabled": true
+   }
+  },
+  {
+   "id": "SVC_EXCH@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "spn": true,
+    "pwdlastset_days": 210,
+    "enabled": true
+   }
+  },
+  {
+   "id": "SVC_BUILD@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "pwdlastset_days": 700,
+    "enabled": true
+   }
+  },
+  {
+   "id": "SVC_WEB@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "spn": true,
+    "pwdlastset_days": 30,
+    "enabled": true
+   }
+  },
+  {
+   "id": "LEGACY.SCANNER@ACME.LOCAL",
+   "type": "User",
+   "props": {
+    "dontreqpreauth": true,
+    "pwdlastset_days": 2190,
+    "enabled": true
+   }
+  }
+ ],
+ "edges": [
+  {
+   "src": "DOMAIN ADMINS@ACME.LOCAL",
+   "dst": "ACME.LOCAL",
+   "rel": "GenericAll",
+   "builtin": true
+  },
+  {
+   "src": "ENTERPRISE ADMINS@ACME.LOCAL",
+   "dst": "ACME.LOCAL",
+   "rel": "GenericAll",
+   "builtin": true
+  },
+  {
+   "src": "EXCHANGE WINDOWS PERMISSIONS@ACME.LOCAL",
+   "dst": "ACME.LOCAL",
+   "rel": "WriteDacl"
+  },
+  {
+   "src": "DC01.ACME.LOCAL",
+   "dst": "ACME.LOCAL",
+   "rel": "DomainController",
+   "builtin": true
+  },
+  {
+   "src": "DOMAIN ADMINS@ACME.LOCAL",
+   "dst": "DC01.ACME.LOCAL",
+   "rel": "AdminTo",
+   "builtin": true
+  },
+  {
+   "src": "DC02.ACME.LOCAL",
+   "dst": "ACME.LOCAL",
+   "rel": "DomainController",
+   "builtin": true
+  },
+  {
+   "src": "DOMAIN ADMINS@ACME.LOCAL",
+   "dst": "DC02.ACME.LOCAL",
+   "rel": "AdminTo",
+   "builtin": true
+  },
+  {
+   "src": "R.KOWALSKI.ADM@ACME.LOCAL",
+   "dst": "DOMAIN ADMINS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "DC01.ACME.LOCAL",
+   "dst": "R.KOWALSKI.ADM@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "S.HADDAD.ADM@ACME.LOCAL",
+   "dst": "DOMAIN ADMINS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "DC01.ACME.LOCAL",
+   "dst": "S.HADDAD.ADM@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "N.MULLER@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.SILVA@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.MULLER@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.PATEL@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.KHAN@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.KIM@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.MULLER@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.JONES@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.MULLER2@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.ITO@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.PATEL@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.MORENO@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.COHEN@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.WANG@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.IVANOV@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.ROSSI@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.DUBOIS@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.NAGY@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.QUINN@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.SATO@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.KIM2@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.YILMAZ@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.PERES@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.ROSSI@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.KHAN@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.BROWN@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.PATEL@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.OKAFOR@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.TANAKA@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.ROSSI@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.REYES@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.MULLER@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.PERES@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.BERG@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.BERG@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.COHEN@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.DUBOIS2@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.NOVAK@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.ITO@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.KIM@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "WS-MKT-001.ACME.LOCAL",
+   "dst": "L.BROWN@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-001.ACME.LOCAL",
+   "dst": "Y.COHEN@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-002.ACME.LOCAL",
+   "dst": "V.MULLER2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-002.ACME.LOCAL",
+   "dst": "C.OKAFOR@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-003.ACME.LOCAL",
+   "dst": "O.PATEL@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-003.ACME.LOCAL",
+   "dst": "L.PERES@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-004.ACME.LOCAL",
+   "dst": "V.IVANOV@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-004.ACME.LOCAL",
+   "dst": "V.ITO@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-005.ACME.LOCAL",
+   "dst": "E.MORENO@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-006.ACME.LOCAL",
+   "dst": "V.IVANOV@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-007.ACME.LOCAL",
+   "dst": "N.MULLER@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-008.ACME.LOCAL",
+   "dst": "K.NOVAK@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-008.ACME.LOCAL",
+   "dst": "E.MORENO@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-009.ACME.LOCAL",
+   "dst": "P.QUINN@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-009.ACME.LOCAL",
+   "dst": "N.MULLER@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-010.ACME.LOCAL",
+   "dst": "O.PATEL@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-011.ACME.LOCAL",
+   "dst": "R.KIM@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-011.ACME.LOCAL",
+   "dst": "B.DUBOIS2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-012.ACME.LOCAL",
+   "dst": "V.MULLER2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-MKT-012.ACME.LOCAL",
+   "dst": "K.PERES@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "Y.MULLER@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.ITO@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.ITO@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.ITO@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.ROSSI@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.LOPEZ@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.MULLER@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.BROWN@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.COSTA@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.ROSSI@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.HALL@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.BERG@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.REYES@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.TANAKA@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.REYES@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.BROWN@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.AHMED@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.YILMAZ@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.YILMAZ@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.GARCIA@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.WEBER@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.AHMED@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.LOPEZ@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.VOGEL@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.IVANOV@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.JONES@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.TANAKA@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.GARCIA@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.AHMED@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.BERG@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.COSTA@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.SILVA@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.IVANOV@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.REYES@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.SMITH@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.KIM@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.HALL@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.REYES2@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.LEVI@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.QUINN@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "WS-SAL-001.ACME.LOCAL",
+   "dst": "Y.HALL@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-002.ACME.LOCAL",
+   "dst": "D.COSTA@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-003.ACME.LOCAL",
+   "dst": "A.ROSSI@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-004.ACME.LOCAL",
+   "dst": "A.ROSSI@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-004.ACME.LOCAL",
+   "dst": "N.QUINN@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-005.ACME.LOCAL",
+   "dst": "M.LOPEZ@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-005.ACME.LOCAL",
+   "dst": "A.ROSSI@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-006.ACME.LOCAL",
+   "dst": "T.ITO@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-007.ACME.LOCAL",
+   "dst": "L.MULLER@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-008.ACME.LOCAL",
+   "dst": "A.GARCIA@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-009.ACME.LOCAL",
+   "dst": "D.TANAKA@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-010.ACME.LOCAL",
+   "dst": "L.AHMED@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-011.ACME.LOCAL",
+   "dst": "G.YILMAZ@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-SAL-012.ACME.LOCAL",
+   "dst": "G.REYES2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "L.AHMED2@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.NOVAK@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.QUINN@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.YILMAZ@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.NOVAK@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.YILMAZ@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.PERES@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.SMITH2@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.BROWN@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.COHEN2@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.OKAFOR@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.YILMAZ@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.SILVA@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.SATO@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.PATEL@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.VOGEL@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.GARCIA@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.PERES@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.VOGEL@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.IVANOV@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.PERES@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.REYES@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.YILMAZ@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.IVANOV@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.KHAN@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.PERES@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.SATO@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.DUBOIS@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.COHEN@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.BROWN@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.QUINN@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.ITO@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.JONES@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.VOGEL@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.KHAN@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.OKAFOR@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.GARCIA@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.QUINN@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.HALL@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.MORENO@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "WS-FIN-001.ACME.LOCAL",
+   "dst": "Y.SMITH2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-002.ACME.LOCAL",
+   "dst": "A.PERES@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-003.ACME.LOCAL",
+   "dst": "T.GARCIA@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-004.ACME.LOCAL",
+   "dst": "M.QUINN@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-004.ACME.LOCAL",
+   "dst": "S.YILMAZ@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-005.ACME.LOCAL",
+   "dst": "F.BROWN@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-005.ACME.LOCAL",
+   "dst": "C.DUBOIS@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-006.ACME.LOCAL",
+   "dst": "N.PERES@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-006.ACME.LOCAL",
+   "dst": "Y.COHEN2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-007.ACME.LOCAL",
+   "dst": "J.PERES@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-007.ACME.LOCAL",
+   "dst": "E.YILMAZ@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-008.ACME.LOCAL",
+   "dst": "V.YILMAZ@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-008.ACME.LOCAL",
+   "dst": "S.YILMAZ@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-009.ACME.LOCAL",
+   "dst": "S.NOVAK@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-009.ACME.LOCAL",
+   "dst": "C.PERES@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-010.ACME.LOCAL",
+   "dst": "E.YILMAZ@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-011.ACME.LOCAL",
+   "dst": "E.YILMAZ@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-011.ACME.LOCAL",
+   "dst": "A.HALL@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-FIN-012.ACME.LOCAL",
+   "dst": "S.NOVAK@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "J.COHEN@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.LEVI@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.LARSEN@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.PATEL@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.COHEN@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.MULLER@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.WEBER@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.YILMAZ2@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.MORENO@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.WANG@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.GARCIA2@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.SMITH@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.IVANOV2@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.SATO@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.NAGY@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.ITO2@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.DUBOIS@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.IVANOV@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.ITO@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.NOVAK@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.AHMED2@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.MULLER@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.VOGEL@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.SATO2@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.PATEL@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.LOPEZ@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.SMITH@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.LEVI@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.SATO@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.DUBOIS2@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.SMITH@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.KIM@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.VOGEL@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.SATO@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.KIM@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.BROWN2@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.PATEL@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.WEBER@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.KIM3@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.BROWN@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "WS-ENG-001.ACME.LOCAL",
+   "dst": "C.AHMED2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-001.ACME.LOCAL",
+   "dst": "N.KIM@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-002.ACME.LOCAL",
+   "dst": "E.ITO@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-003.ACME.LOCAL",
+   "dst": "O.LARSEN@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-004.ACME.LOCAL",
+   "dst": "J.VOGEL@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-004.ACME.LOCAL",
+   "dst": "G.MORENO@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-005.ACME.LOCAL",
+   "dst": "A.WEBER@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-006.ACME.LOCAL",
+   "dst": "J.MULLER@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-007.ACME.LOCAL",
+   "dst": "O.LARSEN@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-008.ACME.LOCAL",
+   "dst": "K.SATO2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-009.ACME.LOCAL",
+   "dst": "K.PATEL@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-010.ACME.LOCAL",
+   "dst": "C.BROWN2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-010.ACME.LOCAL",
+   "dst": "E.PATEL@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-011.ACME.LOCAL",
+   "dst": "A.KIM@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-ENG-012.ACME.LOCAL",
+   "dst": "N.KIM@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "J.SMITH@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.VOGEL@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.YILMAZ@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.AHMED2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.SATO@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.JONES@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.TANAKA@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.REYES@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.PATEL2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.ROSSI2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.LEVI@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.NOVAK2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.MULLER@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.SILVA@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.TANAKA@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.MORENO2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.QUINN2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.IVANOV@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.REYES2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.QUINN@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.PERES@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.DUBOIS@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.KIM@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.AHMED@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.VOGEL@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.COSTA2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.TANAKA@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.LOPEZ@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.PERES@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.BROWN@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.HALL@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.LEVI@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.LEVI@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.IVANOV2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.MORENO@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.ROSSI@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.ROSSI@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.LARSEN2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.SILVA2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.BROWN2@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "WS-HR-001.ACME.LOCAL",
+   "dst": "A.LOPEZ@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-001.ACME.LOCAL",
+   "dst": "L.LEVI@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-002.ACME.LOCAL",
+   "dst": "R.MULLER@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-002.ACME.LOCAL",
+   "dst": "S.AHMED@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-003.ACME.LOCAL",
+   "dst": "C.VOGEL@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-003.ACME.LOCAL",
+   "dst": "D.COSTA2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-004.ACME.LOCAL",
+   "dst": "G.JONES@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-005.ACME.LOCAL",
+   "dst": "R.TANAKA@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-006.ACME.LOCAL",
+   "dst": "K.BROWN2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-006.ACME.LOCAL",
+   "dst": "K.PATEL2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-007.ACME.LOCAL",
+   "dst": "D.LEVI@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-007.ACME.LOCAL",
+   "dst": "R.AHMED2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-008.ACME.LOCAL",
+   "dst": "E.LEVI@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-009.ACME.LOCAL",
+   "dst": "R.TANAKA@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-009.ACME.LOCAL",
+   "dst": "N.DUBOIS@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-010.ACME.LOCAL",
+   "dst": "K.QUINN@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-010.ACME.LOCAL",
+   "dst": "P.QUINN2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-011.ACME.LOCAL",
+   "dst": "D.COSTA2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-011.ACME.LOCAL",
+   "dst": "S.MORENO2@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-012.ACME.LOCAL",
+   "dst": "M.HALL@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "WS-HR-012.ACME.LOCAL",
+   "dst": "M.ROSSI@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "M.CHEN@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "WS-MKT-007.ACME.LOCAL",
+   "dst": "M.CHEN@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "N.COHEN@ACME.LOCAL",
+   "dst": "HELPDESK@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.ROSSI@ACME.LOCAL",
+   "dst": "HELPDESK@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.TANAKA2@ACME.LOCAL",
+   "dst": "HELPDESK@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.PERES@ACME.LOCAL",
+   "dst": "HELPDESK@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.NGUYEN@ACME.LOCAL",
+   "dst": "HELPDESK@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.NAGY@ACME.LOCAL",
+   "dst": "IT-SUPPORT@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.IVANOV2@ACME.LOCAL",
+   "dst": "IT-SUPPORT@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.WANG@ACME.LOCAL",
+   "dst": "IT-SUPPORT@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.KIM@ACME.LOCAL",
+   "dst": "IT-SUPPORT@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.COSTA@ACME.LOCAL",
+   "dst": "IT-SUPPORT@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.IVANOV2@ACME.LOCAL",
+   "dst": "IT-SUPPORT@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-001.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-002.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-003.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-004.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-005.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-006.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-007.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-008.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-009.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-010.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-011.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-MKT-012.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-001.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-002.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-003.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-004.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-005.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-006.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-007.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-008.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-009.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-010.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-011.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-SAL-012.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-001.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-002.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-003.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-004.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-005.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-006.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-007.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-008.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-009.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-010.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-011.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-FIN-012.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-001.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-002.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-003.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-004.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-005.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-006.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-007.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-008.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-009.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-010.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-011.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-ENG-012.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-001.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-002.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-003.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-004.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-005.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-006.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-007.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-008.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-009.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-010.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-011.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WS-HR-012.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "O.HALL@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.LARSEN@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.COSTA@ACME.LOCAL",
+   "dst": "HR@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.KIM@ACME.LOCAL",
+   "dst": "SALES@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.PERES2@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.PATEL2@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.SMITH@ACME.LOCAL",
+   "dst": "ENGINEERING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.PERES@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.BROWN@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.KIM@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.JONES@ACME.LOCAL",
+   "dst": "MARKETING@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.NOVAK3@ACME.LOCAL",
+   "dst": "FINANCE@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.KOWALSKI.ADM@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.HADDAD.ADM@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.MULLER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.SILVA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.MULLER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.PATEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.KHAN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.KIM@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.MULLER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.JONES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.MULLER2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.ITO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.PATEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.MORENO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.COHEN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.WANG@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.IVANOV@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.ROSSI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.DUBOIS@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.NAGY@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.QUINN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.SATO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.KIM2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.YILMAZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.PERES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.ROSSI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.KHAN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.BROWN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.PATEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.OKAFOR@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.TANAKA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.ROSSI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.REYES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.MULLER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.PERES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.BERG@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.BERG@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.COHEN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.DUBOIS2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.NOVAK@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.ITO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.KIM@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.MULLER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.ITO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.ITO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.ITO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.ROSSI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.LOPEZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.MULLER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.BROWN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.COSTA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.ROSSI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.HALL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.BERG@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.REYES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.TANAKA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.REYES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.BROWN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.AHMED@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.YILMAZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.YILMAZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.GARCIA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.WEBER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.AHMED@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.LOPEZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.VOGEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.IVANOV@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.JONES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.TANAKA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.GARCIA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.AHMED@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.BERG@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.COSTA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.SILVA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.IVANOV@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.REYES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.SMITH@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.KIM@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.HALL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.REYES2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.LEVI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.QUINN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.AHMED2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.NOVAK@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.QUINN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.YILMAZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.NOVAK@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.YILMAZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.PERES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.SMITH2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.BROWN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.COHEN2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.OKAFOR@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.YILMAZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.SILVA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.SATO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.PATEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.VOGEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.GARCIA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.PERES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "Y.VOGEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.IVANOV@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.PERES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.REYES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.YILMAZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.IVANOV@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.KHAN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.PERES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.SATO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.DUBOIS@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.COHEN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.BROWN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.QUINN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.ITO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.JONES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.VOGEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.KHAN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.OKAFOR@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.GARCIA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.QUINN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.HALL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.MORENO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.COHEN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.LEVI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.LARSEN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.PATEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.COHEN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.MULLER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.WEBER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.YILMAZ2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.MORENO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.WANG@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.GARCIA2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.SMITH@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.IVANOV2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.SATO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.NAGY@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.ITO2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.DUBOIS@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.IVANOV@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.ITO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "B.NOVAK@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.AHMED2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.MULLER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.VOGEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.SATO2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.PATEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.LOPEZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.SMITH@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.LEVI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.SATO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.DUBOIS2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.SMITH@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.KIM@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.VOGEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.SATO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.KIM@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.BROWN2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.PATEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.WEBER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.KIM3@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.BROWN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.SMITH@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.VOGEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.YILMAZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.AHMED2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.SATO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.JONES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.TANAKA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.REYES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.PATEL2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.ROSSI2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.LEVI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.NOVAK2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.MULLER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.SILVA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.TANAKA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.MORENO2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.QUINN2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.IVANOV@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.REYES2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.QUINN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.PERES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.DUBOIS@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.KIM@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.AHMED@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.VOGEL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.COSTA2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.TANAKA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.LOPEZ@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.PERES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.BROWN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.HALL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.LEVI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "L.LEVI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "D.IVANOV2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "A.MORENO@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.ROSSI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.ROSSI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.LARSEN2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.SILVA2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.BROWN2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "M.CHEN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.COHEN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "F.ROSSI@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "S.TANAKA2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.PERES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.NGUYEN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.NAGY@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.IVANOV2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "C.WANG@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "T.KIM@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "H.COSTA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "V.IVANOV2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "O.HALL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.LARSEN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "J.COSTA@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "G.KIM@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "N.PERES2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.PATEL2@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "R.SMITH@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.PERES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.BROWN@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "P.KIM@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "E.JONES@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "K.NOVAK3@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "SRV-SQL01.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "SRV-WEB01.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "SRV-FILE01.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "DOMAIN USERS@ACME.LOCAL",
+   "dst": "WS-MKT-007.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "WS-MKT-007.ACME.LOCAL",
+   "dst": "T.NGUYEN@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "HELPDESK@ACME.LOCAL",
+   "dst": "IT-SUPPORT@ACME.LOCAL",
+   "rel": "AddMember"
+  },
+  {
+   "src": "IT-SUPPORT@ACME.LOCAL",
+   "dst": "WEBSERVER-LEGACY@ACME.LOCAL",
+   "rel": "Enroll"
+  },
+  {
+   "src": "DOMAIN USERS@ACME.LOCAL",
+   "dst": "USER@ACME.LOCAL",
+   "rel": "Enroll"
+  },
+  {
+   "src": "SVC_SQL@ACME.LOCAL",
+   "dst": "SRV-SQL01.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "SRV-SQL01.ACME.LOCAL",
+   "dst": "R.KOWALSKI.ADM@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "SVC_EXCH@ACME.LOCAL",
+   "dst": "EXCHANGE WINDOWS PERMISSIONS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "ENGINEERING@ACME.LOCAL",
+   "dst": "SVC_BUILD@ACME.LOCAL",
+   "rel": "GenericAll"
+  },
+  {
+   "src": "SVC_BUILD@ACME.LOCAL",
+   "dst": "SRV-FILE01.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "SRV-FILE01.ACME.LOCAL",
+   "dst": "P.NAGY@ACME.LOCAL",
+   "rel": "HasSession"
+  },
+  {
+   "src": "SVC_WEB@ACME.LOCAL",
+   "dst": "SRV-WEB01.ACME.LOCAL",
+   "rel": "AdminTo"
+  },
+  {
+   "src": "HR@ACME.LOCAL",
+   "dst": "C.REYES@ACME.LOCAL",
+   "rel": "ForceChangePassword"
+  },
+  {
+   "src": "HR@ACME.LOCAL",
+   "dst": "P.TANAKA@ACME.LOCAL",
+   "rel": "ForceChangePassword"
+  },
+  {
+   "src": "HR@ACME.LOCAL",
+   "dst": "J.SATO@ACME.LOCAL",
+   "rel": "ForceChangePassword"
+  },
+  {
+   "src": "HR@ACME.LOCAL",
+   "dst": "K.QUINN@ACME.LOCAL",
+   "rel": "ForceChangePassword"
+  },
+  {
+   "src": "HR@ACME.LOCAL",
+   "dst": "D.IVANOV2@ACME.LOCAL",
+   "rel": "ForceChangePassword"
+  },
+  {
+   "src": "SVC_SQL@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "SVC_EXCH@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "SVC_BUILD@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "SVC_WEB@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  },
+  {
+   "src": "LEGACY.SCANNER@ACME.LOCAL",
+   "dst": "DOMAIN USERS@ACME.LOCAL",
+   "rel": "MemberOf"
+  }
+ ]
+}
